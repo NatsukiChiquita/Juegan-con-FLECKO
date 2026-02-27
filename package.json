@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@huggingface/inference": "^4.13.13",
+    "haxball.js": "^4.0.2"
+  }
+}
